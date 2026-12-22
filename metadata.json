@@ -1,0 +1,6 @@
+{
+  "name": "Sable",
+  "description": "One-job private crew payment sheet for studios on BNB Chain using Anoma. Public client invoice, worker-sealed rates, and selective-disclosure receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
